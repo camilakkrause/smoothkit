@@ -131,7 +131,8 @@ Run [examples/savgol_comparison.py](examples/savgol_comparison.py) to compare `s
 python examples/savgol_comparison.py
 ```
 
-*(Once published to GitHub, you can embed the plot directly for both GitHub and PyPI using its `https://raw.githubusercontent.com/camilakkrause/smoothkit/main/examples/savgol_comparison.png` URL.)*
+<img src="https://raw.githubusercontent.com/camilakkrause/smoothkit/main/examples/savgol_comparison.png" />
+
 
 ---
 
