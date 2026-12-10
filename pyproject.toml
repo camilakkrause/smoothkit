@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smoothkit"
+version = "0.1.0"
+description = "Comprehensive Python library for adaptive smoothing, denoising, and interpolation beyond NumPy and SciPy."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Camila"},
+]
+keywords = [
+    "smoothing",
+    "interpolation",
+    "savitzky-golay",
+    "adaptive-filter",
+    "whittaker",
+    "loess",
+    "total-variation",
+    "kalman",
+    "wavelet",
+    "kriging",
+    "signal-processing",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+]
+
+[project.urls]
+Homepage = "https://github.com/camilakkrause/smoothkit"
+Repository = "https://github.com/camilakkrause/smoothkit"
+Documentation = "https://github.com/camilakkrause/smoothkit/tree/main/docs"
+Issues = "https://github.com/camilakkrause/smoothkit/issues"
+
+[project.optional-dependencies]
+examples = [
+    "matplotlib>=3.7",
+]
+dev = [
+    "pytest>=7.0",
+    "build>=1.0",
+    "twine>=5.0",
+    "ruff>=0.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+smoothkit = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
